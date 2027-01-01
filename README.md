@@ -15,6 +15,8 @@
 - 🌱 Currently improving my analytical and technical skills
 - 🎯 Interested in Data Analyst and Business Analyst opportunities
 
+## 🛠️ Technical Skills
+
 ## 🛠️ Tech Stack
 <p>
   <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,jupyter" />
@@ -36,12 +38,13 @@ Excel · Power BI · SQL · Python (pandas, matplotlib)
 - Worked with Excel and Power BI.
 - Created visual reports.
 
-## 📫 Connect With Me
-
-<p>
-  <a href="https://www.linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+## 📫 Connect 
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/shitalkhilari47"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
+
 
 ---
 
