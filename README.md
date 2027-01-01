@@ -30,9 +30,11 @@
 - Analyzed sales data.
 - Created interactive dashboards.
 - Used Excel and Power BI.
+- 
 ## 🔥 GitHub Streak
 ![GitHub Streak](https://streak-stats.demolab.com?user=shitalkhilari47)
 🔗 [View Project](https://github.com/shitalkhilari47/Sales-Performance-Dashboards)
+
 ## 📫 Connect 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
