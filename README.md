@@ -3,7 +3,7 @@
 <p align="center">
   MBA Business Analytics Student | Aspiring Data Analyst
   <br>
-  India 🇮🇳
+  India
 </p>
 
 ## 👩‍💻 About Me
@@ -20,19 +20,12 @@
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/shitalkhilari)
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/shitalkhilari47)
 
-
-
 ## 🛠️ Tech Stack
 <p>
   <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,jupyter" />
 </p>
 
 Excel · Power BI · SQL · Python (pandas, matplotlib)
-![Tools](https://skillicons.dev/icons?i=mysql,react,firebase,git,github)
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-
 
 ## 📌 My Projects
 
@@ -54,14 +47,4 @@ Excel · Power BI · SQL · Python (pandas, matplotlib)
   <a href="https://github.com/shitalkhilari47"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-## 💻 Languages & Tools
 
-![Tools](https://skillicons.dev/icons?i=mysql,react,firebase,git,github)
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-
-
-
-
-⭐ Thanks for visiting my profile!
