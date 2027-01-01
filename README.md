@@ -25,8 +25,6 @@
   <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,jupyter" />
 </p>
 
-Excel · Power BI · SQL · Python (pandas, matplotlib)
-
 ## 📌 My Projects
 
 ### 1. Sales Performance Dashboard
