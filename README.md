@@ -28,6 +28,11 @@
 </p>
 
 Excel · Power BI · SQL · Python (pandas, matplotlib)
+![Tools](https://skillicons.dev/icons?i=mysql,react,firebase,git,github)
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+
 
 ## 📌 My Projects
 
