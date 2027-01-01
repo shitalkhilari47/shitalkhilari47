@@ -15,15 +15,12 @@
 - 🌱 Currently improving my analytical and technical skills
 - 🎯 Interested in Data Analyst and Business Analyst opportunities
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,jupyter" />
+</p>
 
-- Microsoft Excel
-- Power BI
-- SQL
-- Python (Basics)
-- Pandas & Matplotlib
-- Data Visualization
-- Canva
+Excel · Power BI · SQL · Python (pandas, matplotlib)
 
 ## 📌 My Projects
 
