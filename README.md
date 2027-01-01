@@ -33,7 +33,7 @@
 - 
 ## 🔥 GitHub Streak
 ![GitHub Streak](https://streak-stats.demolab.com?user=shitalkhilari47)
-🔗 [View Project](https://github.com/shitalkhilari47/Sales-Performance-Dashboards)
+[View Project](https://github.com/shitalkhilari47/Sales-Performance-Dashboards)
 
 ## 📫 Connect 
 <p align="center">
