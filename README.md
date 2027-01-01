@@ -15,7 +15,12 @@
 - 🌱 Currently improving my analytical and technical skills
 - 🎯 Interested in Data Analyst and Business Analyst opportunities
 
-## 🛠️ Technical Skills
+## 🌐 Connect with Me
+
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/shitalkhilari)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/shitalkhilari47)
+
+
 
 ## 🛠️ Tech Stack
 <p>
@@ -27,16 +32,15 @@ Excel · Power BI · SQL · Python (pandas, matplotlib)
 ## 📌 My Projects
 
 ### 1. Sales Performance Dashboard
+- [Sales Performance Dashboards](https://github.com/shitalkhilari47/Sales-Performance-Dashboards)
 - Analyzed sales data.
 - Created interactive dashboards.
 - Used Excel and Power BI.
+- 
+## 🔥 GitHub Streak
 
+![GitHub Streak](https://streak-stats.demolab.com?user=shitalkhilari47)
 🔗 [View Project](https://github.com/shitalkhilari47/Sales-Performance-Dashboards)
-
-### 2. Big Mart Sales Analysis
-- Analyzed sales performance.
-- Worked with Excel and Power BI.
-- Created visual reports.
 
 ## 📫 Connect 
 <p align="center">
@@ -45,7 +49,14 @@ Excel · Power BI · SQL · Python (pandas, matplotlib)
   <a href="https://github.com/shitalkhilari47"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
+## 💻 Languages & Tools
 
----
+![Tools](https://skillicons.dev/icons?i=mysql,react,firebase,git,github)
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+
+
+
 
 ⭐ Thanks for visiting my profile!
